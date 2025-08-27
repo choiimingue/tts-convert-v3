@@ -1,0 +1,42 @@
+# Environment variables
+.env
+.env.local
+
+# Audio files
+*.mp3
+*.wav
+*.m4a
+
+# Audio output directories
+episode2_audio/
+kiss_story_audio/
+kiss_story_improved/
+kiss_story_paragraphs/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+concat_list.txt
+tagged_text.txt
+paragraph_breakdown.txt
