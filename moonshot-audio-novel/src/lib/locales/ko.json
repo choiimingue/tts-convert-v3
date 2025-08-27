@@ -1,0 +1,27 @@
+{
+  "common": {
+    "play": "재생",
+    "pause": "일시정지",
+    "stop": "정지",
+    "next": "다음",
+    "previous": "이전",
+    "loading": "로딩 중...",
+    "error": "오류가 발생했습니다"
+  },
+  "player": {
+    "title": "오디오 웹소설 플레이어",
+    "currentTime": "현재 재생 시간",
+    "duration": "총 재생 시간",
+    "volume": "볼륨"
+  },
+  "series": {
+    "episode": "화",
+    "completed": "완독",
+    "listening": "청취 중"
+  },
+  "notification": {
+    "subscribe": "알림 신청",
+    "email": "이메일 주소",
+    "kakao": "카카오 채널 추가"
+  }
+}

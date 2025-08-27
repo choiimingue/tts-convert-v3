@@ -1,0 +1,35 @@
+{
+  "name": "Moonshot Audio Novel",
+  "short_name": "Moonshot",
+  "description": "핸즈프리 몰입 청취 경험을 제공하는 오디오 웹소설 PWA",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ],
+  "theme_color": "#2563eb",
+  "background_color": "#ffffff",
+  "display": "standalone",
+  "start_url": "/ko",
+  "scope": "/",
+  "orientation": "portrait",
+  "categories": ["entertainment", "books", "media"],
+  "lang": "ko",
+  "dir": "ltr",
+  "prefer_related_applications": false,
+  "edge_side_panel": {
+    "preferred_width": 400
+  },
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  }
+}
